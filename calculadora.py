@@ -28,8 +28,22 @@ def main ():
 
             elif opcao == "2": 
                 resultado = num1 - num2
-                print(f"\nResultado: ")
+                print(f"\nResultado: {num1} - {num2} = {resultado}\n")
 
+            elif opcao == "3":
+                resultado = num1 * num2
+                print(f"\nResultado: {num1} * {num2} = {resultado}\n")
+
+            elif opcao == "4": 
+                if num2 == 0:
+                    print("\nErro: Não é possivel dividir")
+                else:
+                    resultado = num1 / num2
+                    print(f"\nResultado: {num1} / {num2} = {resultado}\n")
                 
         except ValueError:
             print("Erro: Digite apenas número válidos!\n")
+
+
+if __name__ == "__main__":
+    main()
